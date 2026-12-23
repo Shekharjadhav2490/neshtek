@@ -6,70 +6,7 @@
 <title>Neshtek | Oracle Cloud, AI Automation &amp; Middleware Upgrades</title>
 <meta name="description" content="Neshtek specializes in Oracle Cloud Infrastructure, AI-powered invoice verification, file-system to Object Storage migration, and Oracle Fusion Middleware upgrades.">
 <link rel="icon" href="assets/img/favicon-32.png" type="image/png">
-<style>
-:root{color-scheme:dark;--bg:#091119;--panel:#111e29;--ink:#f4f8fa;--soft:#adbfcb;--line:#30424f;--mint:#91efcf}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,sans-serif}
-h1,h2,h3,p{margin:0}
-h1,h2,h3{line-height:1.08;letter-spacing:-.045em}
-a{color:inherit;text-decoration:none}
-a:hover,summary:hover{color:var(--mint)}
-:focus-visible{outline:3px solid var(--mint);outline-offset:4px}
-.wrap{width:min(1180px,calc(100% - 48px));margin:auto}
-header{border-bottom:1px solid var(--line)}
-.nav,nav,.actions,footer{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
-.nav,footer{justify-content:space-between;padding:17px 0}
-nav,footer{color:var(--soft)}
-.brand{display:inline-flex;align-items:center;gap:10px;color:var(--ink);font-size:25px;font-weight:800;letter-spacing:-.045em}
-.brand img{width:30px;height:30px}
-.button{display:inline-flex;padding:10px 16px;border:1px solid var(--line);border-radius:8px;font-weight:650}
-.primary{background:var(--mint);color:#09241d;border-color:var(--mint)}
-.primary:hover{background:#c6ffe9;color:#09241d}
-.hero{background:radial-gradient(ellipse at 86% 18%,#164145 0%,transparent 57%);border-bottom:1px solid var(--line)}
-.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:clamp(26px,5vw,62px);padding:clamp(54px,9vw,110px) 0}
-h1{font-size:clamp(39px,6.2vw,82px);max-width:13ch}
-h1 span,.label,.arrow,.panel a>span:last-child{color:var(--mint)}
-h2{font-size:clamp(34px,4.3vw,54px)}
-h3{font-size:clamp(23px,2.7vw,32px)}
-.lead{font-size:clamp(17px,2vw,20px);color:var(--soft);max-width:48ch;margin:22px 0 28px}
-.panel{background:#0c1923;border:1px solid #385664;border-radius:18px;overflow:hidden;box-shadow:0 24px 65px #0005}
-.panel h2{font-size:19px;padding:20px 22px;border-bottom:1px solid var(--line);letter-spacing:0}
-.panel a{display:grid;grid-template-columns:1fr auto;align-items:center;gap:12px;padding:12px 22px;border-bottom:1px solid var(--line);font-weight:650}
-.panel a:last-child{border-bottom:0}
-.panel a:hover{background:#172d38}
-.panel small{display:block;color:var(--soft);font-weight:400}
-.section{padding:70px 0}
-.intro{color:var(--soft);margin:14px 0 30px}
-.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
-.card{scroll-margin-top:24px;display:flex;flex-direction:column;gap:14px;padding:clamp(21px,4vw,34px);background:linear-gradient(145deg,#172934,var(--panel));border:1px solid var(--line);border-radius:16px}
-.card:target{border-color:var(--mint)}
-.card>p:not(.label),details p,.service p{color:var(--soft)}
-.label{font-size:14px;font-weight:700}
-details{border-top:1px solid var(--line);padding-top:10px;margin-top:auto}
-summary{cursor:pointer}
-details p{margin-top:8px}
-.arrow{font-weight:650;align-self:flex-start}
-.arrow:hover{text-decoration:underline}
-.band{background:#0e1b25;border-block:1px solid var(--line)}
-.services{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin:24px 0}
-.service{border-top:1px solid var(--line);padding-top:16px}
-.service h3{font-size:23px;margin-bottom:10px}
-footer{font-size:14px}
-.skip{position:absolute;left:12px;top:12px;transform:translateY(-150%);background:var(--bg);padding:8px}
-.skip:focus{transform:none}
-@media(max-width:800px){.hero-grid,.services{grid-template-columns:1fr}.section{padding:50px 0}}
-@media(max-width:560px){.wrap{width:calc(100% - 32px)}.nav{gap:12px}.nav nav{order:3;width:100%;gap:14px}.nav .button{padding:7px 10px}.cards{grid-template-columns:1fr}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-.estimate{max-width:860px;padding:clamp(18px,4vw,32px);border:1px solid var(--line);border-radius:16px;background:var(--panel)}
-.estimate-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-bottom:20px}
-.estimate label{display:grid;gap:6px;color:var(--soft)}
-.estimate input{width:100%;min-width:0;padding:10px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);font:inherit}
-.estimate button{font:inherit;font-weight:700;cursor:pointer}
-.estimate .intro{margin-bottom:12px}
-#estimate-results:not(:empty){padding-top:14px;border-top:1px solid var(--line)}
-@media(max-width:560px){.estimate-fields{grid-template-columns:1fr}}
-</style>
+<link rel="stylesheet" href="assets/css/styles.css?v=sitewide-1">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -129,9 +66,11 @@ footer{font-size:14px}
 </div><a class="arrow" href="contact.html#form">Discuss your middleware upgrade ↗</a>
 </div></section>
 </main>
-<footer class="wrap"><a class="brand" href="index.html">Neshtek</a>
-<nav aria-label="Footer navigation"><a href="webcenter.html">WebCenter</a><a href="products.html">Products</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav>
-<a href="mailto:hello@neshtek.com">hello@neshtek.com</a></footer>
+<footer><div class="wrap site-footer">
+<a class="brand" href="index.html">Neshtek</a>
+<nav aria-label="Footer navigation"><a href="webcenter.html">WebCenter</a><a href="products.html">Products</a><a href="expert-connect.html">Expert Connect</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav>
+<a href="mailto:hello@neshtek.com">hello@neshtek.com</a>
+</div></footer>
 <script>
 const estimator = document.querySelector('#ap-estimator');
 const estimateResults = document.querySelector('#estimate-results');
