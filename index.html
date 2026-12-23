@@ -19,7 +19,7 @@
 <section class="hero"><div class="wrap hero-grid">
 <div><h1>Oracle Cloud and <span>Middleware Experts.</span></h1>
 <p class="lead">Implement Oracle Cloud Infrastructure, automate invoice verification with AI, migrate WebCenter content to OCI Object Storage, and upgrade Oracle Fusion Middleware.</p>
-<div class="actions"><a class="button primary" href="#solutions">Explore solutions</a><a class="button" href="contact.html#form">Book a consultation</a></div></div>
+<div class="actions"><a class="button primary" href="#solutions">Explore solutions</a><a class="button" href="oracle-middleware-upgrade-assessment.html">Explore upgrade assessment</a></div></div>
 <aside class="panel" aria-labelledby="workflows"><h2 id="workflows">What we can help you build</h2>
 <a href="#invoice"><span><small>Document automation</small>AI-Powered AP Invoice Verification</span><span aria-hidden="true">↘</span></a>
 <a href="#health"><span><small>Operations monitoring</small>WebCenter Health Dashboard</span><span aria-hidden="true">↘</span></a>
@@ -28,9 +28,9 @@
 </aside></div></section>
 <section class="section wrap" id="solutions"><h2>Featured solutions</h2>
 <p class="intro">Explore what Neshtek can implement for your team, from invoice processing to platform operations.</p>
-<div class="cards"><article class="card" id="invoice"><p class="label">Document automation</p><h3>AI-Powered AP Invoice Verification</h3><p>Use OCI Document Understanding to extract invoice fields. Review the results alongside the source PDF and validate supplier and invoice data against JD Edwards or Oracle E-Business Suite.</p><details><summary>Implementation scope</summary><p>AI extraction · Confidence-based review · ERP validation</p><p>Oracle Visual Builder + OIC or Angular + Spring Boot</p></details><a class="arrow" href="contact.html#form">Discuss this solution ↗</a></article>
+<div class="cards"><article class="card" id="invoice"><p class="label">Document automation</p><h3>AI-Powered AP Invoice Verification</h3><p>Use OCI Document Understanding to extract invoice fields. Review the results alongside the source PDF and validate supplier and invoice data against JD Edwards or Oracle E-Business Suite.</p><details><summary>Implementation scope</summary><p>AI extraction · Confidence-based review · ERP validation</p><p>Oracle Visual Builder + OIC or Angular + Spring Boot</p></details><a class="arrow" href="ai-invoice-verification.html">See invoice verification and sample workflow ↗</a></article>
 <article class="card" id="health"><p class="label">Operations monitoring</p><h3>WebCenter Health Dashboard</h3><p>Bring server health and stuck-thread checks for Content, Imaging, Capture and WebLogic into a single dashboard.</p><details><summary>Implementation scope</summary><p>Environment views · Managed server health · Operational counts</p><p>Oracle WebCenter · WebLogic · Oracle Database</p></details><a class="arrow" href="contact.html#form">Discuss this solution ↗</a></article>
-<article class="card" id="migration"><p class="label">Cloud migration</p><h3>File System to OCI Object Storage</h3><p>Move Oracle WebCenter Content from file-system storage to OCI Object Storage. Preview eligible document counts, run parallel migration batches, and track progress and exceptions.</p><details><summary>Implementation scope</summary><p>Date-range eligibility preview · Storage tier selection · Parallel transfers · Error tracking</p><p>Oracle WebCenter · OCI Object Storage</p></details><a class="arrow" href="contact.html#form">Discuss this solution ↗</a></article>
+<article class="card" id="migration"><p class="label">Cloud migration</p><h3>File System to OCI Object Storage</h3><p>Move Oracle WebCenter Content from file-system storage to OCI Object Storage. Preview eligible document counts, run parallel migration batches, and track progress and exceptions.</p><details><summary>Implementation scope</summary><p>Date-range eligibility preview · Storage tier selection · Parallel transfers · Error tracking</p><p>Oracle WebCenter · OCI Object Storage</p></details><a class="arrow" href="webcenter-object-storage-migration.html">See migration scope and sample workflow ↗</a></article>
 <article class="card" id="certificates"><p class="label">IT operations</p><h3>Certificate Expiry Tracking</h3><p>Track expiry dates, renewal ownership and upcoming actions across applications and environments.</p><details><summary>Implementation scope</summary><p>Certificate inventory · Renewal dates · Ownership</p><p>Angular · Spring Boot · Oracle Database</p></details><a class="arrow" href="contact.html#form">Discuss this solution ↗</a></article></div>
 </section>
 <section class="section band"><div class="wrap"><h2>Enterprise services</h2>
@@ -63,7 +63,7 @@
 <div class="service"><h3>Oracle WebLogic Server</h3><p>Assess domains, schemas, Java compatibility, and dependencies. Rehearse cutover, validation, and rollback.</p></div>
 <div class="service"><h3>WebCenter Content, Portal &amp; ADF</h3><p>Plan content and portal upgrades, migrate configurations and custom components, and validate Oracle ADF applications.</p></div>
 <div class="service"><h3>Oracle SOA Suite &amp; BPM Suite</h3><p>Assess composites, adapters, workflows, and integrations. Validate end-to-end business processes after migration.</p></div>
-</div><a class="arrow" href="contact.html#form">Discuss your middleware upgrade ↗</a>
+</div><a class="arrow" href="oracle-middleware-upgrade-assessment.html">View the Upgrade Readiness Assessment ↗</a>
 </div></section>
 </main>
 <footer><div class="wrap site-footer">
@@ -94,7 +94,19 @@ estimator.addEventListener('submit', event => {
     ' · Review: ' + currency.format(manualReview) +
     ' · Other operating costs: ' + currency.format(fixed.valueAsNumber) +
     (volume > 0 ? ' · Per invoice: ' + currency.format(total / volume) : '');
-  estimateResults.replaceChildren(heading, breakdown);
+  const inquiry = document.createElement('a');
+  inquiry.className = 'arrow';
+  inquiry.textContent = 'Discuss this estimate';
+  const query = new URLSearchParams({
+    topic: 'invoice',
+    from: 'calculator',
+    invoices: String(volume),
+    pages: pages.value,
+    review: review.value,
+    estimated: total.toFixed(2)
+  });
+  inquiry.href = 'contact.html?' + query + '#form';
+  estimateResults.replaceChildren(heading, breakdown, inquiry);
 });
 estimator.addEventListener('input', () => estimateResults.replaceChildren());
 </script>
